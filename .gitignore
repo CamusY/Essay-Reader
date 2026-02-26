@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+.DS_Store
+.obsidian/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+*.log
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.idea/
+.vscode/
+Thumbs.db
+
+# TypeScript / coverage / caches
+*.tsbuildinfo
+coverage/
+.cache/
+.turbo/
+
+# Runtime debug artifacts
+debug/
+
+# Local paper corpus
+Papers/

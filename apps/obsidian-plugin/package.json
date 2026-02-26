@@ -1,0 +1,20 @@
+{
+  "name": "@paper-reader/obsidian-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@paper-reader/core": "0.1.0",
+    "@paper-reader/translate": "0.1.0",
+    "pdfjs-dist": "^4.8.69"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.8.10",
+    "typescript": "^5.7.3"
+  }
+}

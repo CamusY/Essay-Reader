@@ -1,0 +1,10 @@
+{
+  "id": "paper-reader-suite",
+  "name": "Paper Reader Suite",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Paper reader with in-place highlight and aligned translation.",
+  "author": "Paper Reader",
+  "authorUrl": "https://example.com",
+  "isDesktopOnly": false
+}

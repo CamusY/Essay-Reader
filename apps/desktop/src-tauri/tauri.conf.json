@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Paper Reader Desktop",
+  "version": "0.1.0",
+  "identifier": "com.paperreader.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev --workspace @paper-reader/desktop",
+    "beforeBuildCommand": "npm run build --workspace @paper-reader/desktop",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:4310"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Paper Reader Desktop",
+        "width": 1420,
+        "height": 920,
+        "resizable": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  }
+}

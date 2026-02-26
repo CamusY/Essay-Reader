@@ -1,0 +1,22 @@
+.pr-linked-pane {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  height: 100%;
+}
+
+.pr-col {
+  overflow: auto;
+  padding: 12px;
+}
+
+.pr-line {
+  margin: 0 0 8px;
+  line-height: 1.65;
+  border-radius: 6px;
+  padding: 4px 6px;
+}
+
+.pr-line.active {
+  background: rgba(255, 221, 84, 0.35);
+}

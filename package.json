@@ -1,0 +1,19 @@
+{
+  "name": "paper-reader-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Obsidian-first paper reader with desktop companion",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @paper-reader/core && npm run build --workspace @paper-reader/translate && npm run build --workspace @paper-reader/pdf-viewer && npm run build --workspace @paper-reader/obsidian-plugin && npm run build --workspace @paper-reader/desktop",
+    "typecheck": "npm run typecheck --workspaces",
+    "build:obsidian": "npm run build --workspace @paper-reader/obsidian-plugin",
+    "build:desktop": "npm run build --workspace @paper-reader/desktop"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
